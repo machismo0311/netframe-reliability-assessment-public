@@ -47,8 +47,9 @@ documentation, automation, configuration and change management).
 
 Availability posture was measured at assessment time rather than asserted: cluster quorate 7/7
 (quorum 4, tolerates loss of up to three nodes); all ZFS pools ONLINE with 0 errors and scrubs
-within the last few days; both WAN gateways up with proven failover; UPS A at 63% load (about
-8 minutes runtime), UPS B at 33% (about 29 minutes).
+within the last few days; both WAN gateways up, although automatic failover had not been proven
+by a pull-primary test; UPS A at 63% load (about 8 minutes runtime), UPS B at 33% (about
+29 minutes).
 
 > **Headline verdict.** The reliability weakness is not tooling or documentation. It is
 > structural concentration of risk with manual recovery.
